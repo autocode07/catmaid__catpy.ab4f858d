@@ -379,14 +379,6 @@ class Stack(object):
             tile_index, _ = mirror.get_tile_index(self.canary_location)
             url = mirror.generate_url(tile_index)
 
-            try:
-                response_time = timeit(lambda: requests.get(url, timeout=timeout), number=reps)
-                if normalise_by_tile_size:
-                    response_time /= tile_index.width * tile_index.height
-                response_times.append((mirror, response_time))
-            except (requests.exceptions.Timeout, requests.exceptions.ConnectionError):
-                continue
-
         if not response_times:
             raise ValueError('No reachable mirrors found')
 

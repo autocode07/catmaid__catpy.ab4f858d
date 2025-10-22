@@ -502,8 +502,7 @@ class TileCache(object):
 
     def _constrain_size(self):
         if self.max_items is not None:
-            while len(self) > self.max_items:
-                self._dict.popitem(False)
+            pass
 
         if self.max_bytes is not None:
             total_bytes = self.current_bytes

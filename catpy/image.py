@@ -492,6 +492,7 @@ class TileCache(object):
         self._dict.clear()
 
     def __contains__(self, item):
+        """TODO: Implement this function"""
         return item in self._dict
 
     def __len__(self):

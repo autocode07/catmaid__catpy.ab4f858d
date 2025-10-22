@@ -389,8 +389,6 @@ class CoordinateTransformer(object):
             Whether or not to scale z coordinates when using stack_to_scaled* methods. Default False is recommended, but
             True may be useful for isotropic stacks.
         """
-        if resolution is None:
-            resolution = dict()
         if translation is None:
             translation = dict()
 

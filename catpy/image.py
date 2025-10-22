@@ -498,6 +498,7 @@ class TileCache(object):
         return len(self._dict)
 
     def __iter__(self):
+        """TODO: Implement this function"""
         return iter(self._dict)
 
     def _constrain_size(self):

@@ -512,7 +512,7 @@ class TileCache(object):
                 total_bytes -= value.nbytes
 
 
-class ImageFetcher(object):
+class ImageFetcher():
     show_progress = imported_tqdm
 
     def __init__(

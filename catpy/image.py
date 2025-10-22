@@ -545,7 +545,7 @@ class ImageFetcher(object):
         """
         self.stack = stack
         self.depth_dimension = 'z'
-        self.source_orientation = self.depth_dimension + 'yx'
+        self.source_orientation = 'yx' + self.depth_dimension
 
         self.broken_slice_handling = BrokenSliceHandling(broken_slice_handling)
 
